@@ -1,14 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="250" height="36" viewBox="0 0 250 36" role="img" aria-label="GitHub Xsalis">
-  <defs>
-    <linearGradient id="github-gradient" x1="0" y1="0" x2="250" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#070A13"/>
-      <stop offset="0.38" stop-color="#3B0764"/>
-      <stop offset="0.72" stop-color="#5865F2"/>
-      <stop offset="1" stop-color="#22D3EE"/>
-    </linearGradient>
-  </defs>
-  <rect width="250" height="36" fill="url(#github-gradient)"/>
-  <path fill="#fff" d="M22 8.4a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-2c-2.9.6-3.5-1.2-3.5-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 0 1.6 1.1 1.6 1.1.9 1.6 2.4 1.1 3 .8.1-.7.4-1.1.7-1.4-2.3-.3-4.7-1.1-4.7-4.9 0-1.1.4-2 1-2.7-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.4 4.6-4.7 4.9.4.3.8 1 .8 2.1V27c0 .3.2.6.8.5A9.8 9.8 0 0 0 22 8.4Z"/>
-  <text x="42" y="23" fill="#fff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" letter-spacing="1.4">GITHUB</text>
-  <text x="105" y="23" fill="#fff" font-family="JetBrains Mono, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1.2">Xsalis</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="228" height="44" viewBox="0 0 228 44" role="img" aria-labelledby="title">
+  <title id="title">GitHub — Xalis</title>
+  <rect x="1" y="1" width="226" height="42" rx="7" fill="#191D22" stroke="#3A414A"/>
+  <path fill="#D9DEE4" d="M22 10.1a11 11 0 0 0-3.5 21.4c.5.1.8-.2.8-.5v-2.2c-3.2.7-3.9-1.3-3.9-1.3-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.8 1.2 1.8 1.2 1 1.8 2.6 1.3 3.2 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.2-1.3-5.2-5.5 0-1.2.4-2.2 1.2-3-.1-.3-.5-1.4.1-3 0 0 1-.3 3.2 1.2a10.7 10.7 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.7.1 3 .7.8 1.2 1.8 1.2 3 0 4.2-2.6 5.2-5.2 5.5.4.4.8 1.1.8 2.3V31c0 .3.2.6.8.5A11 11 0 0 0 22 10.1Z"/>
+  <text x="47" y="27" fill="#AEB5BE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">GITHUB</text>
+  <text x="106" y="27" fill="#F0F2F4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Xalis</text>
 </svg>
