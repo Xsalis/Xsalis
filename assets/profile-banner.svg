@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="164" viewBox="0 0 1000 164" role="img" aria-labelledby="title description">
+  <title id="title">Xalis</title>
+  <desc id="description">Vibe Coder</desc>
+  <rect x="1" y="1" width="998" height="162" rx="12" fill="#111418" stroke="#343A42" stroke-width="2"/>
+  <text x="500" y="78" text-anchor="middle" fill="#F0F2F4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="650" letter-spacing="-1.8">Xalis</text>
+  <text x="500" y="119" text-anchor="middle" fill="#AEB5BE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="450" letter-spacing="0.2">Vibe Coder</text>
+</svg>
