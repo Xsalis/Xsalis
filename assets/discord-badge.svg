@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="228" height="44" viewBox="0 0 228 44" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="70" viewBox="0 0 280 70" role="img" aria-labelledby="title">
   <title id="title">Discord — Xalis</title>
-  <rect x="1" y="1" width="226" height="42" rx="7" fill="#191D22" stroke="#3A414A"/>
-  <path fill="#D9DEE4" d="M32.8 13.2a17 17 0 0 0-4.1-1.3l-.3.5-.5 1a15.4 15.4 0 0 0-5.2 0l-.7-1.5a17 17 0 0 0-4.1 1.3c-2.6 3.9-3.3 7.7-3 11.5a17 17 0 0 0 5.1 2.6l1-1.8c-.6-.2-1.2-.5-1.8-.9l.5-.4a12 12 0 0 0 11.1 0l.5.4c-.6.4-1.2.7-1.8.9l1 1.8a17 17 0 0 0 5.1-2.6c.4-4.4-.7-8.2-3-11.5Zm-11.2 9.2c-.9 0-1.7-.9-1.7-1.9s.7-1.9 1.7-1.9 1.7.9 1.7 1.9-.8 1.9-1.7 1.9Zm7.6 0c-.9 0-1.7-.9-1.7-1.9s.8-1.9 1.7-1.9 1.7.9 1.7 1.9-.8 1.9-1.7 1.9Z"/>
-  <text x="57" y="27" fill="#AEB5BE" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">DISCORD</text>
-  <text x="130" y="27" fill="#F0F2F4" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Xalis</text>
+  <rect x="1" y="1" width="278" height="68" rx="22" fill="#14171D" stroke="#303640" stroke-width="2"/>
+  <path fill="#F0F2F5" d="M56 23a21 21 0 0 0-5-1.6l-.3.6-.7 1.2a18.8 18.8 0 0 0-6.3 0l-.9-1.8a21 21 0 0 0-5 1.6c-3.1 4.7-4 9.3-3.6 13.9a20.5 20.5 0 0 0 6.2 3.1l1.2-2.1a16 16 0 0 1-2.2-1.1l.6-.4a14.5 14.5 0 0 0 13.4 0l.6.4a16 16 0 0 1-2.2 1.1l1.2 2.1a20.5 20.5 0 0 0 6.2-3.1c.5-5.3-.8-9.9-3.6-13.9Zm-13.5 11c-1.1 0-2-.9-2-2.2s.9-2.2 2-2.2 2.1 1 2.1 2.2-.9 2.2-2.1 2.2Zm9.2 0c-1.2 0-2.1-.9-2.1-2.2s.9-2.2 2.1-2.2 2 .9 2 2.2-.9 2.2-2 2.2Z"/>
+  <text x="91" y="43" fill="#E8EBEF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="550">Discord · Xalis</text>
 </svg>
